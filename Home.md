@@ -7,7 +7,7 @@ But back to taking notes, the act of taking note overtime amounts to the act of 
 
 ### I want other to take notes too 
 
-To facilitate this habit of taking notes within the context of Katalon Studio, I decided to implement a simple note-taking plug-in called Katalon Notes. The link to the plug-in is at the end of this post. I personally use Trillium Notes which is a Electron-based note taking application, as a central tool to take notes. The obsessive usage of this tool inspired me heavily in designing and implementing Katalon Notes.
+To facilitate this habit of taking notes within the context of Katalon Studio, I decided to implement a simple note-taking plug-in called Katalon Notes. I personally use Trillium Notes which is an Electron-based note taking application, as a central tool to take notes. The obsessive usage of this tool inspired me heavily in designing and implementing Katalon Notes.
 
 The altruistic motivation is that it would, first and foremost, provide heavy Katalon users who also happen to share my interest a way to incorporate their productive habits into Katalon Studio (thus using Katalon Studio more LOL). Second, not that anybody asked for it, but my thought is it would be a great idea for people on your team to take notes collectively. To facilitate this, Katalon Notes saves notes into a local database in project folder so that when you commit your code, you can also commit the database file and the notes will be shared.
 
