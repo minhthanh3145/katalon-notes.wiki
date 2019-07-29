@@ -1,0 +1,7 @@
+Okay, so let it get out of the way. I did not articulate a reason to back up the decision to use NoSQL database. I mainly just wanted to experiment, alright ?
+
+In hindsight though, NoSQL is designed for distributed, unstructured data, and hierarchical notes organization is hardly unstructured. I mean there's words like **hierarchical** and **organization** in that concept. But just because a decision was unintended, it does not mean that we cannot ripe its fruits.
+
+As I sat rationalizing all of this, I realized that I initially went with NoSQL unconsciously because the intention for the notes is not to **just** solely be organized in a hierarchical fashion. As I (repeatedly) said, [Trillium notes](https://github.com/zadam/trilium) gave me the motivation to implement a similar tool as a Katalon plug-in. In Trillium, notes can be linked together as parent-child, or as graph. I saw past these two types of relationship, and decided I wanted to be free in determining however those notes are related in the future. 
+
+Had I sticked to the relational database paradigm, sure, the initial efforts may be significantly lowered, but it would also prohibit future directions. And I'd sure prefer to have the power to do whatever I want to do without too much obstacles. I think Nitrite (or NoSQL in general) served its purpose rightfully in this scenario. 
